@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The Regime Scorecard — Grip or Ice? | Infinity Algo Academy</title>
+<meta name="description" content="The free two-minute pre-open check from the video: three questions, one score, and the playbook for grip, messy, or ice. Download the printable scorecard, checklist and notes pages." />
+<link rel="canonical" href="https://infinityalgoacademy-lang.github.io/THE-REGIME-SCORECARD/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="The Regime Scorecard — Grip or Ice?" />
+<meta property="og:description" content="Three questions. One score. Know whether a level is a wall or a trap door before the open. Free printable scorecard." />
+<meta property="og:url" content="https://infinityalgoacademy-lang.github.io/THE-REGIME-SCORECARD/" />
+<meta property="og:image" content="https://infinityalgoacademy-lang.github.io/THE-REGIME-SCORECARD/assets/og-card.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="Infinity Algo Academy" />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="twitter:title" content="The Regime Scorecard — Grip or Ice?" />
+<meta name="twitter:description" content="Three questions. One score. Know whether a level is a wall or a trap door before the open." />
+<meta name="twitter:image" content="https://infinityalgoacademy-lang.github.io/THE-REGIME-SCORECARD/assets/og-card.png" />
+<meta name="theme-color" content="#090D16" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090D16'/%3E%3Cpath d='M14 44 L26 32 L36 38 L50 20' fill='none' stroke='%2306B6D4' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#090D16; --surface:#0F1624; --elev:#151E30;
+    --ink:#F8FAFC; --mut:#A7B4C6; --mut2:#8494A9;
+    --ac:#06B6D4; --ac2:#6366F1; --pos:#10B981; --neg:#FB7185; --warn:#F59E0B;
+    --line:rgba(6,182,212,.24); --line-soft:rgba(148,163,184,.18);
+    --r:14px; --max:1180px;
+    --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --disp:"Outfit",var(--sans);
+    --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+  body{
+    background:var(--bg); color:var(--ink); font-family:var(--sans);
+    font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:""; position:fixed; inset:0; pointer-events:none; z-index:0;
+    background: radial-gradient(ellipse 70% 60% at 50% 0%, rgba(6,182,212,.07), transparent 70%);
+  }
+  ::selection{background:rgba(6,182,212,.3);color:#fff}
+  a{color:var(--ac);text-decoration:none}
+  a:hover{text-decoration:underline}
+  img{max-width:100%;display:block}
+  :focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:4px}
+  .wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto;position:relative;z-index:1}
+  .skip{position:absolute;left:-9999px;top:12px;z-index:99;background:var(--ac);color:#04212a;padding:10px 16px;border-radius:8px;font-weight:700}
+  .skip:focus{left:12px}
+
+  /* ---------- nav ---------- */
+  .nav{position:sticky;top:0;z-index:50;background:rgba(9,13,22,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-soft)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+  .brand{display:flex;align-items:center;gap:11px;font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+  .brand:hover{text-decoration:none}
+  .brand svg{flex:none}
+  .brand b{color:var(--ac);font-weight:600}
+  .nav-links{display:flex;align-items:center;gap:26px}
+  .nav-links a{font-family:var(--mono);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut2)}
+  .nav-links a:hover{color:var(--ac);text-decoration:none}
+  .nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--ac);color:#052027;font-weight:700;font-size:14px;padding:10px 16px;border-radius:9px;text-decoration:none;letter-spacing:.01em}
+  .nav-cta:hover{background:#22c8e4;text-decoration:none}
+  @media(max-width:820px){.nav-links{display:none}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:76px 0 84px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center}
+  .eyebrow{font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ac);display:flex;align-items:center;gap:10px}
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--ac);display:block}
+  h1{font-family:var(--disp);font-weight:700;font-size:clamp(46px,5.6vw,82px);line-height:.98;letter-spacing:-.035em;margin:20px 0 22px}
+  h1 .cy{color:var(--ac)}
+  .lede{font-size:clamp(18px,1.55vw,21px);line-height:1.55;color:var(--mut);max-width:33em}
+  .lede b{color:var(--ink);font-weight:600}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border-radius:10px;font-weight:700;font-size:16px;text-decoration:none;border:1.5px solid transparent;transition:transform .14s ease,background .14s ease}
+  .btn:hover{text-decoration:none}
+  .btn-primary{background:var(--ac);color:#04212a}
+  .btn-primary:hover{background:#22c8e4}
+  .btn-ghost{border-color:var(--line);color:var(--ink);background:rgba(21,30,48,.5)}
+  .btn-ghost:hover{border-color:var(--ac);background:rgba(6,182,212,.08)}
+  .btn svg{flex:none}
+  .micro{margin-top:18px;font-family:var(--mono);font-size:12.5px;color:var(--mut2);letter-spacing:.04em;display:flex;flex-wrap:wrap;gap:8px 18px}
+  .micro span{display:inline-flex;align-items:center;gap:7px}
+  .micro i{width:5px;height:5px;border-radius:50%;background:var(--ac);display:inline-block}
+
+  /* hero scorecard preview */
+  .card-preview{background:var(--surface);border:1.5px solid var(--line);border-radius:18px;padding:26px;position:relative}
+  .card-preview::after{content:"";position:absolute;inset:0;border-radius:18px;pointer-events:none;background:radial-gradient(circle at 80% 0%,rgba(6,182,212,.08),transparent 55%)}
+  .cp-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--line-soft);margin-bottom:6px}
+  .cp-head span{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut2)}
+  .cp-head b{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--ac);font-weight:600}
+  .cp-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid rgba(148,163,184,.1)}
+  .cp-row:last-of-type{border-bottom:0}
+  .cp-q{font-size:14.5px;color:var(--mut);line-height:1.35}
+  .cp-q b{display:block;color:var(--ink);font-weight:600;font-size:15px;margin-bottom:1px}
+  .pips{display:flex;gap:4px;flex:none}
+  .pip{width:30px;height:30px;border-radius:7px;border:1.5px solid var(--line-soft);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;font-weight:600;color:var(--mut2)}
+  .pip.on-p{background:rgba(16,185,129,.14);border-color:rgba(16,185,129,.55);color:var(--pos)}
+  .pip.on-n{background:rgba(251,113,133,.12);border-color:rgba(251,113,133,.5);color:var(--neg)}
+  .pip.on-z{background:rgba(245,158,11,.12);border-color:rgba(245,158,11,.45);color:var(--warn)}
+  .cp-total{display:flex;align-items:center;justify-content:space-between;margin-top:18px;padding:16px 18px;background:var(--elev);border:1.5px solid rgba(251,113,133,.35);border-radius:12px}
+  .cp-total .lab{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut2)}
+  .cp-total .score{font-family:var(--disp);font-weight:700;font-size:34px;letter-spacing:-.02em;color:var(--neg);line-height:1}
+  .cp-total .score small{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--mut2);display:block;margin-top:5px;font-weight:500}
+  .cp-note{margin-top:14px;font-size:12.5px;color:var(--mut2);line-height:1.5}
+
+  /* ---------- section base ---------- */
+  section{padding:78px 0;position:relative}
+  .sec-head{max-width:760px;margin-bottom:46px}
+  .kicker{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--ac);margin-bottom:14px}
+  h2{font-family:var(--disp);font-weight:700;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.03em}
+  h2 .cy{color:var(--ac)}
+  .sec-head p{margin-top:16px;color:var(--mut);font-size:17.5px;max-width:44em}
+  .rule{height:1px;background:var(--line-soft)}
+
+  /* ---------- three questions ---------- */
+  .qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .qcard{background:var(--surface);border:1.5px solid var(--line-soft);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:14px}
+  .qcard .n{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--ac)}
+  .qcard h3{font-family:var(--disp);font-size:22px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+  .qcard p{color:var(--mut);font-size:15px;line-height:1.55}
+  .scale{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+  .tag{font-family:var(--mono);font-size:11.5px;padding:5px 9px;border-radius:6px;border:1px solid var(--line-soft);color:var(--mut2)}
+  .tag.p{color:var(--pos);border-color:rgba(16,185,129,.38);background:rgba(16,185,129,.07)}
+  .tag.n{color:var(--neg);border-color:rgba(251,113,133,.36);background:rgba(251,113,133,.06)}
+  .tag.z{color:var(--warn);border-color:rgba(245,158,11,.32);background:rgba(245,158,11,.06)}
+
+  /* ---------- interactive scorer ---------- */
+  .scorer{background:linear-gradient(180deg,rgba(15,22,36,.75),rgba(15,22,36,.4));border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+  .scorer-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:start}
+  .panel{background:var(--surface);border:1.5px solid var(--line);border-radius:18px;padding:30px}
+  .panel + .panel{margin-top:18px}
+  .qblock{padding:20px 0;border-bottom:1px solid rgba(148,163,184,.12)}
+  .qblock:first-child{padding-top:0}
+  .qblock:last-of-type{border-bottom:0;padding-bottom:0}
+  .qblock .qlab{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut2);margin-bottom:7px}
+  .qblock .qtitle{font-family:var(--disp);font-size:21px;font-weight:600;margin-bottom:12px;letter-spacing:-.01em}
+  .opts{display:flex;flex-wrap:wrap;gap:8px}
+  .opt{appearance:none;background:var(--elev);border:1.5px solid var(--line-soft);color:var(--mut);border-radius:9px;padding:11px 15px;font-family:var(--sans);font-size:14.5px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:9px;transition:border-color .12s,background .12s,color .12s}
+  .opt:hover{border-color:rgba(6,182,212,.5);color:var(--ink)}
+  .opt .pt{font-family:var(--mono);font-size:11.5px;color:var(--mut2);font-weight:600}
+  .opt[aria-pressed="true"]{background:rgba(6,182,212,.1);border-color:var(--ac);color:var(--ink)}
+  .opt[aria-pressed="true"] .pt{color:var(--ac)}
+  .opt[data-val="1"][aria-pressed="true"]{border-color:rgba(16,185,129,.6);background:rgba(16,185,129,.1)}
+  .opt[data-val="-1"][aria-pressed="true"]{border-color:rgba(251,113,133,.55);background:rgba(251,113,133,.09)}
+  .opt[data-val="0"][aria-pressed="true"]{border-color:rgba(245,158,11,.5);background:rgba(245,158,11,.08)}
+
+  .result{position:sticky;top:92px}
+  .res-inner{background:var(--surface);border:1.5px solid var(--line-soft);border-radius:18px;padding:32px;transition:border-color .2s}
+  .res-inner[data-regime="grip"]{border-color:rgba(16,185,129,.5)}
+  .res-inner[data-regime="messy"]{border-color:rgba(245,158,11,.5)}
+  .res-inner[data-regime="ice"]{border-color:rgba(251,113,133,.5)}
+  .res-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line-soft);padding-bottom:22px;margin-bottom:22px}
+  .res-top .l{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut2)}
+  .res-score{font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;letter-spacing:-.04em;color:var(--mut2)}
+  .res-score small{font-size:20px;color:var(--mut2);font-weight:500;letter-spacing:0}
+  .res-badge{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;padding:8px 12px;border-radius:7px;border:1px solid var(--line-soft);color:var(--mut2);white-space:nowrap}
+  .res-inner[data-regime="grip"] .res-badge{color:var(--pos);border-color:rgba(16,185,129,.5);background:rgba(16,185,129,.1)}
+  .res-inner[data-regime="messy"] .res-badge{color:var(--warn);border-color:rgba(245,158,11,.45);background:rgba(245,158,11,.08)}
+  .res-inner[data-regime="ice"] .res-badge{color:var(--neg);border-color:rgba(251,113,133,.5);background:rgba(251,113,133,.09)}
+  .res-inner[data-regime="grip"] .res-score{color:var(--pos)}
+  .res-inner[data-regime="messy"] .res-score{color:var(--warn)}
+  .res-inner[data-regime="ice"] .res-score{color:var(--neg)}
+  .res-title{font-family:var(--disp);font-size:26px;font-weight:700;letter-spacing:-.02em;margin-bottom:10px}
+  .res-body{color:var(--mut);font-size:15px;line-height:1.6;min-height:96px}
+  .res-body b{color:var(--ink);font-weight:600}
+  .res-foot{border-top:1px solid var(--line-soft);margin-top:22px;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .reset{background:none;border:0;color:var(--mut2);font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;padding:6px 0}
+  .reset:hover{color:var(--ac)}
+  .res-foot .hint{font-size:12px;color:var(--mut2)}
+  @media(max-width:900px){.scorer-grid{grid-template-columns:1fr}.result{position:static}}
+
+  /* ---------- regime cards ---------- */
+  .rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .rcard{border:1.5px solid var(--line-soft);border-radius:var(--r);padding:28px;background:var(--surface);position:relative;overflow:hidden}
+  .rcard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--mut2)}
+  .rcard.grip::before{background:var(--pos)} .rcard.messy::before{background:var(--warn)} .rcard.ice::before{background:var(--neg)}
+  .rcard .rt{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px}
+  .rcard.grip .rt{color:var(--pos)} .rcard.messy .rt{color:var(--warn)} .rcard.ice .rt{color:var(--neg)}
+  .rcard h3{font-family:var(--disp);font-size:24px;font-weight:600;letter-spacing:-.015em;margin-bottom:10px}
+  .rcard p{color:var(--mut);font-size:15px;line-height:1.6}
+  .rcard .do{margin-top:16px;padding-top:14px;border-top:1px solid rgba(148,163,184,.12);font-size:14px;color:var(--mut2)}
+  .rcard .do b{color:var(--ink);font-weight:600;display:block;margin-bottom:3px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+
+  /* ---------- case study ---------- */
+  .case-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+  .stat-strip{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+  .stat{background:var(--surface);border:1.5px solid var(--line-soft);border-radius:12px;padding:18px 20px}
+  .stat .v{font-family:var(--mono);font-size:24px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .stat .v.neg{color:var(--neg)} .stat .v.pos{color:var(--pos)}
+  .stat .l{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut2);margin-top:6px}
+  .timeline{position:relative;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:1.5px;background:rgba(148,163,184,.18)}
+  .tl-item{position:relative;padding:0 0 30px}
+  .tl-item:last-child{padding-bottom:0}
+  .tl-item::before{content:"";position:absolute;left:-26px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--mut2)}
+  .tl-item.ice::before{border-color:var(--neg)} .tl-item.grip::before{border-color:var(--pos)}
+  .tl-time{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--ac);margin-bottom:4px}
+  .tl-item h4{font-family:var(--disp);font-size:20px;font-weight:600;margin-bottom:4px;letter-spacing:-.01em}
+  .tl-item p{color:var(--mut);font-size:15px;line-height:1.55}
+
+  /* ---------- inside the pdf ---------- */
+  .inside{background:rgba(15,22,36,.45);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+  .inside-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .doc{background:linear-gradient(160deg,#F8FAFC,#E9EEF5);border-radius:10px;padding:26px 26px 30px;color:#0B1220;max-width:430px;transform:rotate(-1.4deg);border:1px solid #cbd5e1}
+  .doc-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px solid #0B1220;padding-bottom:10px;margin-bottom:16px}
+  .doc-head b{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+  .doc-head span{font-family:var(--mono);font-size:9px;color:#64748B;letter-spacing:.1em}
+  .doc h4{font-family:var(--disp);font-size:23px;letter-spacing:-.02em;margin-bottom:3px}
+  .doc .sub{font-size:10.5px;color:#64748B;margin-bottom:16px}
+  .doc-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #dbe3ec;font-size:11.5px}
+  .doc-row:last-child{border-bottom:0}
+  .doc-row b{font-weight:600}
+  .doc-pips{display:flex;gap:4px}
+  .doc-pip{width:22px;height:22px;border:1px solid #94a3b8;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:9px;font-family:var(--mono);color:#475569}
+  .doc-pip.on{background:#0e7490;border-color:#0e7490;color:#fff}
+  .doc-total{display:flex;justify-content:space-between;align-items:center;background:#0B1220;color:#F8FAFC;border-radius:7px;padding:10px 13px;margin-top:14px}
+  .doc-total .s{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+  .doc-total .v{font-family:var(--disp);font-weight:700;font-size:20px;color:#FB7185}
+  .contents{list-style:none;display:grid;gap:0}
+  .contents li{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid rgba(148,163,184,.12);align-items:flex-start}
+  .contents li:first-child{padding-top:0}
+  .contents .ico{flex:none;width:34px;height:34px;border-radius:8px;background:rgba(6,182,212,.08);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--ac)}
+  .contents b{display:block;font-size:16px;font-weight:600;margin-bottom:2px}
+  .contents p{font-size:14.5px;color:var(--mut2);line-height:1.5}
+
+  /* ---------- watch ---------- */
+  .watch-card{display:grid;grid-template-columns:1.05fr .95fr;border:1.5px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface)}
+  .watch-thumb{position:relative;min-height:330px;background:
+    radial-gradient(ellipse at 30% 20%,rgba(6,182,212,.18),transparent 60%),
+    linear-gradient(150deg,#0d1626,#0a101c);display:flex;align-items:center;justify-content:center;border-right:1px solid var(--line-soft)}
+  .watch-thumb .play{width:84px;height:84px;border-radius:50%;background:rgba(6,182,212,.12);border:1.5px solid rgba(6,182,212,.5);display:flex;align-items:center;justify-content:center;transition:transform .15s,background .15s}
+  .watch-card:hover .play{transform:scale(1.05);background:rgba(6,182,212,.2)}
+  .watch-thumb .bars{position:absolute;inset:auto 0 0 0;width:100%;height:70px;opacity:.5}
+  .watch-copy{padding:38px 36px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+  .watch-copy .k{font-family:var(--mono);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ac)}
+  .watch-copy h3{font-family:var(--disp);font-size:clamp(24px,2.4vw,34px);line-height:1.1;letter-spacing:-.02em;font-weight:700}
+  .watch-copy p{color:var(--mut);font-size:15.5px;line-height:1.6}
+  .chapters{display:grid;grid-template-columns:1fr 1fr;gap:2px 24px;margin-top:6px;list-style:none}
+  .chapters li{display:flex;gap:10px;font-size:13.5px;color:var(--mut2);padding:5px 0;border-bottom:1px solid rgba(148,163,184,.08)}
+  .chapters .t{font-family:var(--mono);font-size:12px;color:var(--ac);flex:none;font-variant-numeric:tabular-nums}
+  @media(max-width:900px){.watch-card{grid-template-columns:1fr}.watch-thumb{border-right:0;min-height:220px;border-bottom:1px solid var(--line-soft)}}
+
+  /* ---------- faq ---------- */
+  .faq-list{display:grid;gap:0;border-top:1px solid var(--line-soft)}
+  details{border-bottom:1px solid var(--line-soft)}
+  summary{cursor:pointer;list-style:none;padding:22px 44px 22px 0;position:relative;font-family:var(--disp);font-size:19px;font-weight:600;letter-spacing:-.01em}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:24px;color:var(--ac);font-weight:400}
+  details[open] summary::after{content:"−"}
+  details p{padding:0 0 24px;color:var(--mut);font-size:15.5px;line-height:1.65;max-width:60em}
+  details p b{color:var(--ink)}
+
+  /* ---------- final cta ---------- */
+  .final{text-align:center;padding:92px 0 84px;border-top:1px solid var(--line-soft);background:radial-gradient(ellipse 60% 80% at 50% 100%,rgba(6,182,212,.08),transparent 70%)}
+  .final h2{max-width:16em;margin-inline:auto}
+  .final p{color:var(--mut);margin:18px auto 0;max-width:34em}
+  .final .hero-cta{justify-content:center}
+  .final .micro{justify-content:center}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--line-soft);padding:40px 0;color:var(--mut2);font-size:13px}
+  .foot-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+  .foot-brand{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+  .foot-brand b{color:var(--ac)}
+  .foot-links{display:flex;gap:22px;flex-wrap:wrap}
+  .foot-links a{color:var(--mut2);font-size:13px}
+  .foot-links a:hover{color:var(--ac)}
+  .disclaimer{max-width:62em;margin-top:22px;line-height:1.6;color:#6f7d92;font-size:11.5px}
+
+  /* ---------- responsive ---------- */
+  @media(max-width:980px){
+    .hero-grid,.case-grid,.inside-grid{grid-template-columns:1fr;gap:38px}
+    .qgrid,.rgrid{grid-template-columns:1fr}
+    .card-preview{max-width:560px}
+    .inside .doc{margin-inline:auto}
+    .hero{padding:52px 0 60px}
+    section{padding:60px 0}
+  }
+  @media(max-width:640px){
+    body{font-size:16px}
+    .wrap{width:calc(100% - 36px)}
+    .hero-cta .btn{width:100%}
+    .chapters{grid-template-columns:1fr}
+    .stat-strip{grid-template-columns:1fr 1fr}
+    .panel{padding:22px}
+    .res-inner{padding:24px}
+    .res-score{font-size:52px}
+  }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://infinityalgoacademy-lang.github.io/THE-REGIME-SCORECARD/",
+   "url": "https://infinityalgoacademy-lang.github.io/THE-REGIME-SCORECARD/",
+   "name": "The Regime Scorecard — Grip or Ice? | Infinity Algo Academy",
+   "description": "The free two-minute pre-open check: three questions, one score, and the playbook for grip, messy, or ice.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Infinity Algo Academy",
+    "url": "https://www.youtube.com/@InfinityAlgoAcademy"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://infinityalgoacademy-lang.github.io/THE-REGIME-SCORECARD/assets/og-card.png",
+    "width": 1200,
+    "height": 630
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Gamma exposure and dealer hedging"
+   }
+  },
+  {
+   "@type": "DigitalDocument",
+   "name": "The Regime Scorecard (PDF)",
+   "url": "https://infinityalgoacademy-lang.github.io/THE-REGIME-SCORECARD/assets/THE-REGIME-SCORECARD.pdf",
+   "encodingFormat": "application/pdf",
+   "license": "Free to share — send the page link, not the file",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Infinity Algo Academy",
+    "url": "https://www.youtube.com/@InfinityAlgoAcademy"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is the scorecard really free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. No email, no sign-up, no upsell. The download is a three-page PDF you can print or fill in on a tablet. Everything on this site and on the channel is free."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What exactly is the gamma flip?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The price where dealers' net gamma switches from positive to negative. Above the flip, hedging pushes against the move (grip). Below it, hedging pushes with the move (ice). It is a condition, not support or resistance."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work on SPX, NQ, or single stocks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The logic is about dealer hedging in options, so it applies to any market with a liquid options chain. The video's worked example is ES, where 7,400 on SPX is roughly 7,409 on ES."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need paid gamma data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You need positioning you trust, not a guess inferred from customer flow. Page 2 of the scorecard includes a short data-quality test."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this a signal or financial advice?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It is an educational framework. The score does not tell you what to buy or sell; it tells you which playbook fits the environment."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="./">
+      <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0F1624" stroke="rgba(6,182,212,.35)" stroke-width="2"/><path d="M14 44 L26 32 L36 38 L50 20" fill="none" stroke="#06B6D4" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Infinity <b>Algo</b> Academy</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#check">The check</a>
+      <a href="#playbook">Playbook</a>
+      <a href="#case">Case study</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="assets/THE-REGIME-SCORECARD.pdf" download>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+      Download free
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Free download · from the video</div>
+        <h1>The Regime <span class="cy">Scorecard</span></h1>
+        <p class="lede">Three questions. One score. Before the open, you know whether a level is a <b>wall</b> or a <b>trap door</b> — grip, messy, or ice.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="assets/THE-REGIME-SCORECARD.pdf" download>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            Download the scorecard
+          </a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@InfinityAlgoAcademy" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.84.43A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.84-.43a2.5 2.5 0 0 0 1.76-1.77A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>
+            Watch the breakdown
+          </a>
+        </div>
+        <div class="micro">
+          <span><i></i>Free · no sign-up</span>
+          <span><i></i>Print at home</span>
+          <span><i></i>3 pages + notes log</span>
+        </div>
+      </div>
+
+      <div class="card-preview" aria-hidden="true">
+        <div class="cp-head"><span>Regime scorecard</span><b>PRE-OPEN</b></div>
+        <div class="cp-row">
+          <div class="cp-q"><b>1 · Net gamma</b>Positive or negative?</div>
+          <div class="pips"><span class="pip on-n">−1</span><span class="pip">0</span><span class="pip">+1</span></div>
+        </div>
+        <div class="cp-row">
+          <div class="cp-q"><b>2 · Price vs the flip</b>Above, below, or on it?</div>
+          <div class="pips"><span class="pip on-n">−1</span><span class="pip">0</span><span class="pip">+1</span></div>
+        </div>
+        <div class="cp-row">
+          <div class="cp-q"><b>3 · The walls</b>Positive strike near, or negatives in the way?</div>
+          <div class="pips"><span class="pip on-n">−1</span><span class="pip">0</span><span class="pip">+1</span></div>
+        </div>
+        <div class="cp-total">
+          <div class="lab">Total</div>
+          <div class="score">−3<small>ICE</small></div>
+        </div>
+        <p class="cp-note">Example: December 3, 9:33 ET. Net gamma −$5.3B, price below the flip, negatives between 7,350 and 7,400.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT IT IS -->
+  <section id="what">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">The two-minute check</div>
+        <h2>Most traders check the level.<br><span class="cy">Almost nobody checks the road.</span></h2>
+        <p>The scorecard does not pick your trade. It picks your playbook. Three questions about dealer positioning, each scored +1, 0, or −1, and one answer: is the market gripping or sliding today?</p>
+      </div>
+      <div class="qgrid">
+        <div class="qcard">
+          <div class="n">QUESTION 01</div>
+          <h3>Net gamma</h3>
+          <p>Are dealers long or short gamma overall? Positive means their hedging pushes against the move. Negative means it pushes with it.</p>
+          <div class="scale"><span class="tag p">Positive +1</span><span class="tag n">Negative −1</span></div>
+        </div>
+        <div class="qcard">
+          <div class="n">QUESTION 02</div>
+          <h3>Price vs the flip</h3>
+          <p>The gamma flip is the price where net gamma switches sign. Above it, grip. Below it, ice. Right on it, the road is changing.</p>
+          <div class="scale"><span class="tag p">Above +1</span><span class="tag z">On it 0</span><span class="tag n">Below −1</span></div>
+        </div>
+        <div class="qcard">
+          <div class="n">QUESTION 03</div>
+          <h3>The walls</h3>
+          <p>Are you near a big positive strike that can pin price — or are there big negative strikes sitting between price and the next wall?</p>
+          <div class="scale"><span class="tag p">Positive near +1</span><span class="tag n">Negatives in the way −1</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE -->
+  <section class="scorer" id="check">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Run it now</div>
+        <h2>Score today in <span class="cy">ten seconds</span>.</h2>
+        <p>Pick one answer per question. This is the same logic as the printed card, and the same check from the video.</p>
+      </div>
+      <div class="scorer-grid">
+        <div class="panel">
+          <div class="qblock">
+            <div class="qlab">Question 01</div>
+            <div class="qtitle">Net gamma</div>
+            <div class="opts" role="group" aria-label="Net gamma">
+              <button class="opt" type="button" data-q="1" data-val="1" aria-pressed="false"><span class="pt">+1</span> Positive</button>
+              <button class="opt" type="button" data-q="1" data-val="-1" aria-pressed="false"><span class="pt">−1</span> Negative</button>
+            </div>
+          </div>
+          <div class="qblock">
+            <div class="qlab">Question 02</div>
+            <div class="qtitle">Price vs the flip</div>
+            <div class="opts" role="group" aria-label="Price vs the flip">
+              <button class="opt" type="button" data-q="2" data-val="1" aria-pressed="false"><span class="pt">+1</span> Above</button>
+              <button class="opt" type="button" data-q="2" data-val="0" aria-pressed="false"><span class="pt">0</span> Right on it</button>
+              <button class="opt" type="button" data-q="2" data-val="-1" aria-pressed="false"><span class="pt">−1</span> Below</button>
+            </div>
+          </div>
+          <div class="qblock">
+            <div class="qlab">Question 03</div>
+            <div class="qtitle">The walls</div>
+            <div class="opts" role="group" aria-label="The walls">
+              <button class="opt" type="button" data-q="3" data-val="1" aria-pressed="false"><span class="pt">+1</span> Near a big positive strike</button>
+              <button class="opt" type="button" data-q="3" data-val="-1" aria-pressed="false"><span class="pt">−1</span> Negatives between price and the wall</button>
+              <button class="opt" type="button" data-q="3" data-val="0" aria-pressed="false"><span class="pt">0</span> Neither</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="result">
+          <div class="res-inner" id="res" data-regime="idle" aria-live="polite">
+            <div class="res-top">
+              <div>
+                <div class="l">Your score</div>
+                <div class="res-score" id="resScore">—</div>
+              </div>
+              <div class="res-badge" id="resBadge">NOT SCORED</div>
+            </div>
+            <div class="res-title" id="resTitle">Answer all three</div>
+            <div class="res-body" id="resBody">Choose one option for each question and the playbook appears here. The score doesn’t pick your trade — it picks how you trade.</div>
+            <div class="res-foot">
+              <button class="reset" type="button" id="reset">Reset</button>
+              <span class="hint">Educational tool · not a signal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAYBOOK -->
+  <section id="playbook">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">The playbook</div>
+        <h2>Same level. <span class="cy">Different weather.</span></h2>
+        <p>+2 or better is grip. −2 or worse is ice. Everything in between is messy, and messy is a decision too.</p>
+      </div>
+      <div class="rgrid">
+        <div class="rcard grip">
+          <div class="rt">+2 or better</div>
+          <h3>Grip</h3>
+          <p>Dealers are long gamma. Hedges absorb the move, ranges hold, and levels that were drawn a week ago start to matter again.</p>
+          <div class="do"><b>Allowed</b>Fade the edge — but wait for absorption and a five-minute candle closing back your way.</div>
+        </div>
+        <div class="rcard messy">
+          <div class="rt">−1 to +1</div>
+          <h3>Messy</h3>
+          <p>The signals disagree. This is where most accounts bleed quietly, because the setup looks good and the road does not care.</p>
+          <div class="do"><b>Allowed</b>Size down or wait. No hero trades.</div>
+        </div>
+        <div class="rcard ice">
+          <div class="rt">−2 or worse</div>
+          <h3>Ice</h3>
+          <p>Dealers are short gamma. Their hedging feeds the move: levels break, and once they break, the move extends.</p>
+          <div class="do"><b>Allowed</b>Don’t fade anything. Sit out, or wait for the break and go with it.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE -->
+  <section id="case">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Real session · December 3 · ES</div>
+        <h2>The day the road <span class="cy">changed at lunch</span>.</h2>
+        <p>Same instrument. Same session. Two completely different regimes — and the scorecard caught both.</p>
+      </div>
+      <div class="case-grid">
+        <div>
+          <div class="stat-strip">
+            <div class="stat"><div class="v neg">−$5.3B</div><div class="l">Net gamma · 9:33 ET</div></div>
+            <div class="stat"><div class="v neg">−3</div><div class="l">Score · ice</div></div>
+            <div class="stat"><div class="v neg">−60 pts</div><div class="l">Slide · nothing slowed it</div></div>
+            <div class="stat"><div class="v pos">+$5.2B</div><div class="l">Net gamma · 14:39 ET</div></div>
+          </div>
+          <div class="stat" style="margin-top:12px"><div class="v">7,405.98</div><div class="l">Close · pinned near the 7,400 strike</div></div>
+        </div>
+        <div class="timeline">
+          <div class="tl-item ice">
+            <div class="tl-time">09:33 ET</div>
+            <h4>Ice</h4>
+            <p>Net gamma negative, price below the flip, most strikes between 7,350 and 7,400 negative. Score −3. The play was not to fade the first push.</p>
+          </div>
+          <div class="tl-item ice">
+            <div class="tl-time">MIDDAY</div>
+            <h4>The slide</h4>
+            <p>Price ran more than 60 points in a couple of hours. Every dealer hedge was chasing in the same direction. Fading it was the expensive trade.</p>
+          </div>
+          <div class="tl-item grip">
+            <div class="tl-time">14:39 ET</div>
+            <h4>Grip</h4>
+            <p>Price reached the biggest positive strike on the board. Net gamma flipped to +$5.2B. Price chopped around the strike and closed almost on it.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIDE THE PDF -->
+  <section class="inside" id="inside">
+    <div class="wrap inside-grid">
+      <div>
+        <div class="sec-head" style="margin-bottom:30px">
+          <div class="kicker">What you download</div>
+          <h2>One PDF. <span class="cy">Three pages.</span></h2>
+          <p>Print it, keep it beside the screen, and fill it in before the open. No app, no account, no data collection.</p>
+        </div>
+        <ul class="contents">
+          <li>
+            <span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
+            <div><b>Page 1 — The scorecard</b><p>Three questions, the +1 / 0 / −1 boxes, the total, and the grip / messy / ice thresholds.</p></div>
+          </li>
+          <li>
+            <span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h9"/></svg></span>
+            <div><b>Page 2 — The checklist &amp; playbook</b><p>The rules for each regime, the re-check triggers, and the data-quality test before you trust a gamma map.</p></div>
+          </li>
+          <li>
+            <span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>
+            <div><b>Page 3 — The notes page</b><p>A week-long log: date, net gamma, price vs flip, walls, total, regime, and what you actually did.</p></div>
+          </li>
+        </ul>
+      </div>
+      <div class="doc" aria-hidden="true">
+        <div class="doc-head"><b>The Regime Scorecard</b><span>INFINITY ALGO ACADEMY</span></div>
+        <h4>Pre-open check</h4>
+        <div class="sub">Date ____________ · Instrument ____________</div>
+        <div class="doc-row"><span><b>1 · Net gamma</b></span><div class="doc-pips"><span class="doc-pip">−1</span><span class="doc-pip">0</span><span class="doc-pip on">+1</span></div></div>
+        <div class="doc-row"><span><b>2 · Price vs flip</b></span><div class="doc-pips"><span class="doc-pip">−1</span><span class="doc-pip">0</span><span class="doc-pip on">+1</span></div></div>
+        <div class="doc-row"><span><b>3 · The walls</b></span><div class="doc-pips"><span class="doc-pip">−1</span><span class="doc-pip">0</span><span class="doc-pip on">+1</span></div></div>
+        <div class="doc-total"><span class="s">Total → regime</span><span class="v">+3 · GRIP</span></div>
+        <div style="margin-top:14px;font-size:9.5px;color:#64748B;line-height:1.5">Grip: fade the edge, wait for absorption. Messy: size down or wait. Ice: don’t fade — sit out or go with the break.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WATCH -->
+  <section id="watch">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Watch first, then score</div>
+        <h2>The full breakdown is <span class="cy">on the channel</span>.</h2>
+        <p>Dealers, hedging, the gamma flip, zero DTE, and the live December 3 walkthrough — with the charts redrawn from the actual numbers.</p>
+      </div>
+      <a class="watch-card" href="https://www.youtube.com/@InfinityAlgoAcademy" target="_blank" rel="noopener">
+        <div class="watch-thumb">
+          <div class="play" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="#06B6D4"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+          <svg class="bars" viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 52 L40 46 L80 54 L120 40 L160 49 L200 34 L240 43 L280 28 L320 40 L360 22 L400 33 L440 18 L480 30 L520 16 L560 26 L600 12" fill="none" stroke="#06B6D4" stroke-width="2"/></svg>
+        </div>
+        <div class="watch-copy">
+          <span class="k">Infinity Algo Academy · YouTube</span>
+          <h3>Gamma Grip or Ice? The 2-Minute Check That Decides If a Level Holds</h3>
+          <p>The video this page belongs to. If you only have two minutes, start at <b style="color:var(--ink)">6:26</b> for the check itself.</p>
+          <ul class="chapters">
+            <li><span class="t">0:00</span> The same level held — then broke</li>
+            <li><span class="t">1:25</span> Gamma, explained</li>
+            <li><span class="t">2:43</span> Short gamma: ice</li>
+            <li><span class="t">3:41</span> The gamma flip</li>
+            <li><span class="t">6:26</span> The two-minute check</li>
+            <li><span class="t">7:46</span> December 3, live</li>
+          </ul>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Questions</div>
+        <h2>Answers, <span class="cy">without the hype</span>.</h2>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>Is the scorecard really free?</summary>
+          <p>Yes. No email, no sign-up, no upsell. The download is a three-page PDF you can print or fill in on a tablet. Everything on this site and on the channel is free.</p>
+        </details>
+        <details>
+          <summary>What exactly is the gamma flip?</summary>
+          <p>The price where dealers’ <b>net gamma</b> switches from positive to negative. Above the flip, hedging pushes against the move (grip). Below it, hedging pushes with the move (ice). It is a condition, not support or resistance — it can move during the session as positions change.</p>
+        </details>
+        <details>
+          <summary>Does it work on SPX, NQ, or single stocks?</summary>
+          <p>The logic is about dealer hedging in options, so it applies to any market with a liquid options chain. The video’s worked example is <b>ES</b>, where 7,400 on SPX is roughly 7,409 on ES. Keep the instrument’s own strike grid and flip level when you score it.</p>
+        </details>
+        <details>
+          <summary>Do I need paid gamma data?</summary>
+          <p>You need positioning you trust, not a guess inferred from customer flow. The checklist on page 2 includes a short data-quality test: if a tool cannot tell you how it knows who is long and who is short, treat its levels as a hypothesis.</p>
+        </details>
+        <details>
+          <summary>Is this a signal or financial advice?</summary>
+          <p>No. It is an educational framework. The score does not tell you what to buy or sell; it tells you which playbook fits the environment. Futures and options carry substantial risk, and you are responsible for your own decisions.</p>
+        </details>
+        <details>
+          <summary>Can I share the PDF with my group?</summary>
+          <p>Yes — share this page link rather than re-uploading the file, so everyone gets the current version: <b>infinityalgoacademy-lang.github.io/THE-REGIME-SCORECARD</b></p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final">
+    <div class="wrap">
+      <div class="kicker">Before the next open</div>
+      <h2>Know the road <span class="cy">before you trade it</span>.</h2>
+      <p>Download the scorecard, run the three questions, and stop guessing whether the level is real.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="assets/THE-REGIME-SCORECARD.pdf" download>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Download the free scorecard
+        </a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@InfinityAlgoAcademy" target="_blank" rel="noopener">Watch on YouTube</a>
+      </div>
+      <div class="micro"><span><i></i>PDF · 3 pages</span><span><i></i>Letter &amp; A4</span><span><i></i>No sign-up</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Infinity <b>Algo</b> Academy</div>
+        <div style="margin-top:6px;font-size:12.5px">The road before the trade.</div>
+      </div>
+      <div class="foot-links">
+        <a href="https://www.youtube.com/@InfinityAlgoAcademy" target="_blank" rel="noopener">YouTube</a>
+        <a href="assets/THE-REGIME-SCORECARD.pdf" download>Download</a>
+        <a href="#check">Run the check</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <p class="disclaimer">Educational content only. Nothing on this page is financial advice, a signal service, or a recommendation to buy or sell any instrument. Futures and options involve substantial risk. Past performance does not guarantee future results. © <span id="yr">2026</span> Infinity Algo Academy.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var state = {1:null, 2:null, 3:null};
+  var opts = Array.prototype.slice.call(document.querySelectorAll('.opt'));
+  var res = document.getElementById('res');
+  var scoreEl = document.getElementById('resScore');
+  var badgeEl = document.getElementById('resBadge');
+  var titleEl = document.getElementById('resTitle');
+  var bodyEl = document.getElementById('resBody');
+
+  var copy = {
+    grip: {
+      title: 'Grip — the road grabs.',
+      body: '<b>Playbook:</b> fading the edge is allowed. Wait for absorption, then a five-minute candle closing back your way. Breakouts tend to stall at the level, and big positive strikes act like magnets late in the day.'
+    },
+    messy: {
+      title: 'Messy — the signals disagree.',
+      body: '<b>Playbook:</b> size down or wait. No hero trades. This is where good-looking setups fail for no obvious reason — the map and the weather are not aligned.'
+    },
+    ice: {
+      title: 'Ice — the road is sliding.',
+      body: '<b>Playbook:</b> don’t fade anything. Either sit out, or wait for the level to break and go with it. On ice, the same level that was a wall becomes a trap door.'
+    }
+  };
+
+  function render(){
+    var answered = state[1] !== null && state[2] !== null && state[3] !== null;
+    if(!answered){
+      res.setAttribute('data-regime','idle');
+      scoreEl.textContent = '—';
+      badgeEl.textContent = 'NOT SCORED';
+      titleEl.textContent = 'Answer all three';
+      bodyEl.innerHTML = 'Choose one option for each question and the playbook appears here. The score doesn’t pick your trade — it picks how you trade.';
+      return;
+    }
+    var total = state[1] + state[2] + state[3];
+    var regime = total >= 2 ? 'grip' : total <= -2 ? 'ice' : 'messy';
+    res.setAttribute('data-regime', regime);
+    scoreEl.textContent = total > 0 ? '+' + total : total < 0 ? '−' + Math.abs(total) : '0';
+    badgeEl.textContent = regime.toUpperCase();
+    titleEl.textContent = copy[regime].title;
+    bodyEl.innerHTML = copy[regime].body;
+  }
+
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var q = btn.getAttribute('data-q');
+      state[q] = parseInt(btn.getAttribute('data-val'), 10);
+      opts.forEach(function(b){
+        if(b.getAttribute('data-q') === q){
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        }
+      });
+      render();
+    });
+  });
+
+  document.getElementById('reset').addEventListener('click', function(){
+    state = {1:null, 2:null, 3:null};
+    opts.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+    render();
+  });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>

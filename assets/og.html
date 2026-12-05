@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Inter:wght@400;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1200px;height:630px;overflow:hidden}
+  body{
+    background:#090D16;color:#F8FAFC;font-family:"Inter",sans-serif;
+    background-image:radial-gradient(ellipse 70% 80% at 12% 0%,rgba(6,182,212,.16),transparent 62%),
+                     radial-gradient(ellipse 60% 70% at 100% 100%,rgba(99,102,241,.12),transparent 60%);
+    position:relative;
+  }
+  .frame{position:absolute;inset:26px;border:1.5px solid rgba(6,182,212,.22);border-radius:18px}
+  .in{position:absolute;inset:0;padding:64px 68px;display:flex;flex-direction:column}
+  .kick{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#06B6D4;display:flex;align-items:center;gap:12px}
+  .kick::before{content:"";width:30px;height:2px;background:#06B6D4}
+  h1{font-family:"Outfit",sans-serif;font-weight:700;font-size:96px;line-height:.94;letter-spacing:-.04em;margin-top:26px}
+  h1 em{font-style:normal;color:#06B6D4}
+  .sub{margin-top:22px;font-size:23px;line-height:1.45;color:#A7B4C6;max-width:22em}
+  .sub b{color:#F8FAFC;font-weight:600}
+  .row{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+  .pills{display:flex;gap:10px}
+  .pill{font-family:"IBM Plex Mono",monospace;font-size:14px;letter-spacing:.12em;text-transform:uppercase;padding:11px 15px;border-radius:8px;border:1.5px solid rgba(148,163,184,.28);color:#A7B4C6}
+  .pill.g{color:#10B981;border-color:rgba(16,185,129,.5);background:rgba(16,185,129,.1)}
+  .pill.w{color:#F59E0B;border-color:rgba(245,158,11,.45);background:rgba(245,158,11,.08)}
+  .pill.i{color:#FB7185;border-color:rgba(251,113,133,.5);background:rgba(251,113,133,.1)}
+  .who{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:15px;letter-spacing:.06em;color:#F8FAFC;line-height:1.5}
+  .who span{display:block;color:#8494A9;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:6px}
+  .score{position:absolute;top:64px;right:68px;text-align:right}
+  .score .v{font-family:"Outfit",sans-serif;font-weight:700;font-size:72px;line-height:.9;letter-spacing:-.04em;color:#FB7185}
+  .score .l{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8494A9;margin-top:9px}
+</style>
+</head>
+<body>
+  <div class="frame"></div>
+  <div class="in">
+    <div class="kick">Free download · from the video</div>
+    <h1>The Regime<br><em>Scorecard</em></h1>
+    <p class="sub">Three questions before the open. <b>Know if the level is a wall or a trap door.</b></p>
+    <div class="row">
+      <div class="pills"><span class="pill g">Grip</span><span class="pill w">Messy</span><span class="pill i">Ice</span></div>
+      <div class="who"><span>Infinity Algo Academy</span>youtube.com/@InfinityAlgoAcademy</div>
+    </div>
+  </div>
+  <div class="score"><div class="v">−3</div><div class="l">Dec 3 · 9:33 ET</div></div>
+</body>
+</html>

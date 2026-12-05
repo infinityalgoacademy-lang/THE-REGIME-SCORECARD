@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>The Regime Scorecard — printable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  @page { size: Letter; margin: 0; }
+  :root{
+    --ink:#0B1220; --slate:#475569; --mute:#64748B;
+    --cyan:#0E7490; --green:#047857; --red:#BE123C; --amber:#B45309;
+    --line:#CBD5E1; --soft:#E2E8F0; --panel:#F6F8FB;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:#fff;color:var(--ink);font-family:"Inter",Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{width:8.5in;height:11in;padding:.55in .62in .5in;page-break-after:always;position:relative;display:flex;flex-direction:column;overflow:hidden}
+  .page:last-child{page-break-after:auto}
+  .top{display:flex;align-items:center;justify-content:space-between;border-bottom:1.5px solid var(--ink);padding-bottom:8px}
+  .brand{display:flex;align-items:center;gap:8px;font-family:"IBM Plex Mono",monospace;font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+  .brand svg{display:block}
+  .brand b{color:var(--cyan)}
+  .tag{font-family:"IBM Plex Mono",monospace;font-size:7.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+  h1{font-family:"Outfit",sans-serif;font-size:34px;font-weight:700;letter-spacing:-.03em;line-height:1;margin-top:22px}
+  .sub{font-size:11px;color:var(--slate);margin-top:7px;line-height:1.5;max-width:5.6in}
+  .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:7.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin-top:20px}
+  .meta{display:grid;grid-template-columns:1fr 1fr .8fr;gap:14px;margin-top:14px}
+  .field{border-bottom:1px solid var(--line);padding-bottom:5px}
+  .field .l{font-family:"IBM Plex Mono",monospace;font-size:6.8px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
+
+  .qtable{margin-top:20px;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .qrow{display:grid;grid-template-columns:26px 1.55fr 2.05fr 1.05fr;align-items:center;gap:10px;padding:13px 12px;border-bottom:1px solid var(--soft);background:#fff}
+  .qrow:last-child{border-bottom:0}
+  .qrow.head{background:var(--ink);color:#fff;padding:7px 12px;border-bottom:0}
+  .qrow.head .h{font-family:"IBM Plex Mono",monospace;font-size:6.8px;letter-spacing:.16em;text-transform:uppercase;color:#CBD5E1}
+  .qrow .n{font-family:"IBM Plex Mono",monospace;font-size:9px;color:var(--cyan);font-weight:600}
+  .qrow .q b{display:block;font-size:12px;font-weight:700;margin-bottom:1px}
+  .qrow .q span{font-size:8.6px;color:var(--mute);line-height:1.35;display:block}
+  .qrow .why{font-size:8.6px;color:var(--slate);line-height:1.4}
+  .picks{display:flex;gap:6px;justify-content:flex-end}
+  .pick{width:34px;text-align:center}
+  .pick .box{width:26px;height:26px;border:1.2px solid var(--line);border-radius:4px;margin:0 auto 3px;position:relative}
+  .pick .box::after{content:"";position:absolute;inset:5px;border-radius:2px;background:transparent}
+  .pick.p .box{border-color:rgba(4,120,87,.45)} .pick.p .box::after{background:rgba(4,120,87,.12)}
+  .pick.z .box{border-color:rgba(180,83,9,.4)} .pick.z .box::after{background:rgba(180,83,9,.1)}
+  .pick.n .box{border-color:rgba(190,18,60,.42)} .pick.n .box::after{background:rgba(190,18,60,.1)}
+  .pick .v{font-family:"IBM Plex Mono",monospace;font-size:8px;font-weight:600;letter-spacing:.02em}
+  .pick.p .v{color:var(--green)} .pick.z .v{color:var(--amber)} .pick.n .v{color:var(--red)}
+  .pick .c{font-size:6.4px;color:var(--mute);display:block;margin-top:1px;letter-spacing:.04em}
+
+  .total{margin-top:16px;display:grid;grid-template-columns:1.1fr 1.9fr;gap:10px}
+  .totalbox{border:1.5px solid var(--ink);border-radius:6px;padding:12px 14px;display:flex;align-items:center;justify-content:space-between}
+  .totalbox .l{font-family:"IBM Plex Mono",monospace;font-size:8px;letter-spacing:.16em;text-transform:uppercase}
+  .totalbox .line{flex:1;border-bottom:1.5px solid var(--line);margin:0 10px;height:18px}
+  .totalbox .s{font-family:"Outfit",sans-serif;font-size:22px;font-weight:700;line-height:1;min-width:44px;text-align:right}
+  .bands{display:grid;grid-template-columns:1fr 1fr 1fr;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .band{padding:9px 10px;border-right:1px solid var(--soft)}
+  .band:last-child{border-right:0}
+  .band .r{font-family:"Outfit",sans-serif;font-size:13px;font-weight:700;margin-bottom:1px}
+  .band .t{font-family:"IBM Plex Mono",monospace;font-size:7px;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+  .band.g{background:rgba(4,120,87,.06)} .band.g .r{color:var(--green)}
+  .band.m{background:rgba(180,83,9,.06)} .band.m .r{color:var(--amber)}
+  .band.i{background:rgba(190,18,60,.06)} .band.i .r{color:var(--red)}
+
+  .example{margin-top:14px;background:var(--panel);border-left:3px solid var(--red);padding:11px 13px;display:flex;gap:12px;align-items:flex-start}
+  .example .k{font-family:"IBM Plex Mono",monospace;font-size:7px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);white-space:nowrap;padding-top:2px}
+  .example p{font-size:8.8px;color:var(--slate);line-height:1.5}
+  .example b{color:var(--ink)}
+
+  .foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--soft);display:flex;justify-content:space-between;align-items:center;font-family:"IBM Plex Mono",monospace;font-size:6.8px;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+  .foot b{color:var(--cyan);font-weight:600}
+
+  /* page 2 */
+  h2{font-family:"Outfit",sans-serif;font-size:24px;font-weight:700;letter-spacing:-.025em;margin-top:18px;line-height:1.05}
+  .lead{font-size:9.6px;color:var(--slate);margin-top:5px;line-height:1.5;max-width:6.2in}
+  .rules{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:16px}
+  .rulecard{border:1px solid var(--line);border-radius:6px;padding:12px 12px 13px;position:relative}
+  .rulecard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:6px 0 0 6px}
+  .rulecard.g::before{background:var(--green)} .rulecard.m::before{background:var(--amber)} .rulecard.i::before{background:var(--red)}
+  .rulecard .h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+  .rulecard .h b{font-family:"Outfit",sans-serif;font-size:16px;letter-spacing:-.01em}
+  .rulecard.g .h b{color:var(--green)} .rulecard.m .h b{color:var(--amber)} .rulecard.i .h b{color:var(--red)}
+  .rulecard .h span{font-family:"IBM Plex Mono",monospace;font-size:6.6px;letter-spacing:.1em;color:var(--mute)}
+  .rulecard p{font-size:8.4px;color:var(--slate);line-height:1.5}
+  .rulecard .do{margin-top:7px;padding-top:7px;border-top:1px solid var(--soft);font-size:8.4px;color:var(--ink);line-height:1.45}
+  .rulecard .do b{font-family:"IBM Plex Mono",monospace;font-size:6.6px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);display:block;margin-bottom:2px}
+
+  .twocol{display:grid;grid-template-columns:1.08fr .92fr;gap:14px;margin-top:16px}
+  .block{border:1px solid var(--line);border-radius:6px;padding:13px 14px}
+  .block h3{font-family:"Outfit",sans-serif;font-size:13px;font-weight:700;letter-spacing:-.01em;margin-bottom:3px}
+  .block .s{font-size:8px;color:var(--mute);margin-bottom:9px;line-height:1.4}
+  .checks{list-style:none;display:grid;gap:6px}
+  .checks li{display:flex;gap:7px;font-size:8.6px;color:var(--slate);line-height:1.45}
+  .checks .b{flex:none;width:12px;height:12px;border:1px solid var(--line);border-radius:3px;margin-top:1px}
+  .checks .t b{color:var(--ink)}
+  .quality{background:var(--panel)}
+  .quality .checks .b{border-color:var(--cyan)}
+  .note{margin-top:9px;font-size:8px;color:var(--mute);line-height:1.45;border-top:1px solid var(--soft);padding-top:7px}
+
+  /* page 3 */
+  .log{width:100%;border-collapse:collapse;margin-top:14px;table-layout:fixed}
+  .log th{background:var(--ink);color:#fff;font-family:"IBM Plex Mono",monospace;font-size:6.4px;letter-spacing:.1em;text-transform:uppercase;text-align:left;padding:7px 6px;font-weight:500}
+  .log td{border:1px solid var(--line);height:54px;padding:4px 6px;vertical-align:top;font-size:8px;color:var(--mute)}
+  .log tr:nth-child(even) td{background:#FBFCFE}
+  .hintrow{font-family:"IBM Plex Mono",monospace;font-size:6.2px;letter-spacing:.04em;color:#94A3B8;text-transform:uppercase}
+  .review{margin-top:14px;border:1px solid var(--line);border-radius:6px;padding:12px 14px;background:var(--panel)}
+  .review h3{font-family:"Outfit",sans-serif;font-size:12px;margin-bottom:8px}
+  .review .ln{border-bottom:1px solid var(--line);height:20px}
+  .review .ln + .ln{margin-top:8px}
+  .disc{margin-top:12px;font-size:7.2px;color:var(--mute);line-height:1.5}
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div class="page">
+  <div class="top">
+    <div class="brand">
+      <svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0B1220"/><path d="M14 44 L26 32 L36 38 L50 20" fill="none" stroke="#0E7490" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Infinity <b>Algo</b> Academy
+    </div>
+    <div class="tag">Free download · v1 · infinityalgoacademy-lang.github.io/THE-REGIME-SCORECARD</div>
+  </div>
+
+  <h1>The Regime Scorecard</h1>
+  <p class="sub">The two-minute pre-open check. Three questions about dealer positioning, each scored +1, 0 or −1. The total tells you whether the road is gripping or sliding — before you risk anything on a level.</p>
+
+  <div class="meta">
+    <div class="field"><div class="l">Date</div></div>
+    <div class="field"><div class="l">Instrument</div></div>
+    <div class="field"><div class="l">Time of check</div></div>
+  </div>
+
+  <div class="qtable">
+    <div class="qrow head">
+      <div class="h">#</div><div class="h">Question</div><div class="h">What you are reading</div><div class="h" style="text-align:right">Score (circle one)</div>
+    </div>
+    <div class="qrow">
+      <div class="n">01</div>
+      <div class="q"><b>Net gamma</b><span>Long or short gamma overall.</span></div>
+      <div class="why">Positive = dealers’ hedges push against the move. Negative = hedges push with it.</div>
+      <div class="picks">
+        <div class="pick n"><div class="box"></div><span class="v">−1</span></div>
+        <div class="pick z"><div class="box"></div><span class="v">0</span></div>
+        <div class="pick p"><div class="box"></div><span class="v">+1</span></div>
+      </div>
+    </div>
+    <div class="qrow">
+      <div class="n">02</div>
+      <div class="q"><b>Price vs the flip</b><span>Where price sits relative to the gamma flip.</span></div>
+      <div class="why">Above the flip = grip condition. Below = ice. Right on it = the road is changing.</div>
+      <div class="picks">
+        <div class="pick n"><div class="box"></div><span class="v">−1</span></div>
+        <div class="pick z"><div class="box"></div><span class="v">0</span></div>
+        <div class="pick p"><div class="box"></div><span class="v">+1</span></div>
+      </div>
+    </div>
+    <div class="qrow">
+      <div class="n">03</div>
+      <div class="q"><b>The walls</b><span>The strikes around price.</span></div>
+      <div class="why">Near a big positive strike that can pin price = +1. Big negative strikes between price and the next wall = −1.</div>
+      <div class="picks">
+        <div class="pick n"><div class="box"></div><span class="v">−1</span></div>
+        <div class="pick z"><div class="box"></div><span class="v">0</span></div>
+        <div class="pick p"><div class="box"></div><span class="v">+1</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="total">
+    <div class="totalbox"><span class="l">Total</span><span class="line"></span><span class="s"></span></div>
+    <div class="bands">
+      <div class="band g"><div class="r">Grip</div><div class="t">+2 or better</div></div>
+      <div class="band m"><div class="r">Messy</div><div class="t">−1 to +1</div></div>
+      <div class="band i"><div class="r">Ice</div><div class="t">−2 or worse</div></div>
+    </div>
+  </div>
+
+  <div class="example">
+    <div class="k">Worked example<br>Dec 3 · ES</div>
+    <p><b>9:33 ET:</b> net gamma −$5.3B (−1), price below the flip (−1), most strikes between 7,350 and 7,400 negative (−1). Total <b>−3 → ice</b>. Price slid more than 60 points before the biggest positive strike flipped the regime to <b>+$5.2B</b> by 14:39 and closed at <b>7,405.98</b>.</p>
+  </div>
+
+  <div class="foot"><span>Educational framework · not financial advice</span><span>Page 1 of 3 · <b>@InfinityAlgoAcademy</b></span></div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+  <div class="top">
+    <div class="brand">
+      <svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0B1220"/><path d="M14 44 L26 32 L36 38 L50 20" fill="none" stroke="#0E7490" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Infinity <b>Algo</b> Academy
+    </div>
+    <div class="tag">The Regime Scorecard · page 2</div>
+  </div>
+
+  <h2>The playbook</h2>
+  <p class="lead">The score does not pick your trade. It picks how you trade. Read the regime first, then decide whether the level in front of you is even worth touching.</p>
+
+  <div class="rules">
+    <div class="rulecard g">
+      <div class="h"><b>Grip</b><span>+2 OR BETTER</span></div>
+      <p>Dealers are long gamma. Hedges absorb the move, ranges hold, and old levels start to matter again. Big positive strikes act like magnets late in the day.</p>
+      <div class="do"><b>Playbook</b>Fade the edge — but wait for absorption, then a five-minute candle closing back your way. Breakouts tend to stall.</div>
+    </div>
+    <div class="rulecard m">
+      <div class="h"><b>Messy</b><span>−1 TO +1</span></div>
+      <p>The signals disagree. Clean-looking setups fail for no obvious reason because the map and the weather are not aligned.</p>
+      <div class="do"><b>Playbook</b>Size down or wait. No hero trades.</div>
+    </div>
+    <div class="rulecard i">
+      <div class="h"><b>Ice</b><span>−2 OR WORSE</span></div>
+      <p>Dealers are short gamma. Their hedging feeds the move: levels break, and once they break, the move extends as every hedge chases price.</p>
+      <div class="do"><b>Playbook</b>Don’t fade anything. Sit out, or wait for the break and go with it.</div>
+    </div>
+  </div>
+
+  <div class="twocol">
+    <div class="block">
+      <h3>Re-check triggers</h3>
+      <div class="s">The score is a snapshot, not a tattoo. The flip moves during the day.</div>
+      <ul class="checks">
+        <li><span class="b"></span><span class="t">Price approaches the flip — the regime can change without any level breaking.</span></li>
+        <li><span class="b"></span><span class="t">Price reaches the biggest strike on the board.</span></li>
+        <li><span class="b"></span><span class="t">After scheduled news.</span></li>
+        <li><span class="b"></span><span class="t">After lunch — positioning has been rebuilt.</span></li>
+        <li><span class="b"></span><span class="t">Monthly / quarterly expiration and CPI days: treat the morning score as a draft.</span></li>
+      </ul>
+    </div>
+    <div class="block quality">
+      <h3>Data-quality test</h3>
+      <div class="s">Not all gamma data is equal. Before you trust a map, ask:</div>
+      <ul class="checks">
+        <li><span class="b"></span><span class="t"><b>Is this positioning, or a guess?</b> Many free tools infer long/short from customer flow.</span></li>
+        <li><span class="b"></span><span class="t"><b>Does it update through the day?</b> A morning-only map goes stale.</span></li>
+        <li><span class="b"></span><span class="t"><b>Can it explain how it knows?</b> If not, treat the levels as a hypothesis.</span></li>
+        <li><span class="b"></span><span class="t"><b>Is the strike grid the instrument’s own?</b> SPX and ES do not share exact levels.</span></li>
+      </ul>
+      <div class="note">Even with perfect data, gamma does not predict direction. It tells you the environment — whether a move gets absorbed or pushed further.</div>
+    </div>
+  </div>
+
+  <div class="block" style="margin-top:14px">
+    <h3>The one sentence to keep</h3>
+    <div class="s" style="margin-bottom:0">A level without regime is a guess. Regime without a level is a mood. You need both — map, then weather, then traffic.</div>
+  </div>
+
+  <div class="foot"><span>Educational framework · not financial advice</span><span>Page 2 of 3 · <b>@InfinityAlgoAcademy</b></span></div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+  <div class="top">
+    <div class="brand">
+      <svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0B1220"/><path d="M14 44 L26 32 L36 38 L50 20" fill="none" stroke="#0E7490" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Infinity <b>Algo</b> Academy
+    </div>
+    <div class="tag">The Regime Scorecard · page 3</div>
+  </div>
+
+  <h2>Notes — one week</h2>
+  <p class="lead">Fill one line per session. The value is not the score itself; it is the pattern you see after five days of writing it down.</p>
+
+  <table class="log">
+    <colgroup>
+      <col style="width:11%"><col style="width:12%"><col style="width:12%"><col style="width:12%"><col style="width:8%"><col style="width:12%"><col style="width:33%">
+    </colgroup>
+    <thead>
+      <tr><th>Date</th><th>Net gamma + / −</th><th>Price vs flip</th><th>Walls + / − / 0</th><th>Total</th><th>Regime</th><th>What I did / what I saw</th></tr>
+    </thead>
+    <tbody>
+      <tr><td></td><td class="hintrow">+/−</td><td class="hintrow">above / below / on</td><td class="hintrow">+/−/0</td><td></td><td class="hintrow">grip / messy / ice</td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </tbody>
+  </table>
+
+  <div class="review">
+    <h3>Weekly review</h3>
+    <div class="ln"></div>
+    <div class="ln"></div>
+    <div class="ln"></div>
+  </div>
+
+  <p class="disc"><b>Disclaimer.</b> This scorecard is an educational framework. It is not financial advice, not a signal service, and not a recommendation to buy or sell any instrument. Futures and options involve substantial risk. Past performance does not guarantee future results. You are responsible for your own decisions and risk. © Infinity Algo Academy · youtube.com/@InfinityAlgoAcademy</p>
+
+  <div class="foot"><span>Free to share — send the page link, not the file</span><span>Page 3 of 3 · <b>@InfinityAlgoAcademy</b></span></div>
+</div>
+
+</body>
+</html>
